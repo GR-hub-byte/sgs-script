@@ -1,7 +1,7 @@
 {
-  "version": "20261229161942",
-  "size": 12931842,
-  "sha256": "cece69ce9e6280df5cf63fe39ef386137a8792c9f7fd6fcaa5f37d077abb77dc",
-  "notes": "# \u66f4\u65b0\u8bf4\u660e\n\n- \u652f\u6301\u6279\u91cf\u5bfc\u5165\u8d26\u53f7\u548c\u5bc6\u7801\uff0c\u53ef\u4ece TXT \u6216\u526a\u8d34\u677f\u5bfc\u5165\u5e76\u8c03\u6574\u987a\u5e8f\u3002\n- \u652f\u6301\u6309\u8d26\u53f7\u987a\u5e8f\u6267\u884c\u4efb\u52a1\uff0c\u6bcf\u4e2a\u8d26\u53f7\u5b8c\u6210\u4e0b\u7ebf\u540e\u968f\u673a\u7b49\u5f85 8 \u5230 10 \u79d2\u3002\n- \u9b54\u795e\u5165\u4fb5\u672a\u5f00\u653e\u65f6\u81ea\u52a8\u8df3\u8fc7\u3002\n- \u592a\u865a\u5e7b\u5883\u53ef\u6309\u51fb\u8d25\u654c\u65b9\u6b66\u5c06\u6570\u91cf\u505c\u6b62\u3002\n- \u66f4\u65b0\u68c0\u67e5\u5f39\u7a97\u4f1a\u663e\u793a\u672c\u6b21\u7248\u672c\u7684\u66f4\u65b0\u5185\u5bb9\u3002",
-  "release": "V0.0.5"
+  "version": "20261229164731",
+  "release": "V0.0.5",
+  "size": 13119648,
+  "sha256": "7ee717a4c93bddc0237a25cab9d096c264b8f67a93f08c133427ac06dc75bd47",
+  "notes": "本次请解压一次，退出旧版后双击 三国杀脱机日常V0.0.5.exe。之后更新将直接下载 EXE。\n\n- 新版程序名包含版本号。从这个版本起，后续更新直接下载 EXE，退出旧版后双击即可运行。\n- 支持批量导入账号和密码，可从 TXT 或剪贴板导入并调整顺序。\n- 支持按账号顺序执行任务，每个账号完成下线后随机等待 8 到 10 秒。\n- 魔神入侵未开放时自动跳过。\n- 太虚幻境可按击败敌方武将数量停止。\n- 更新检查弹窗会显示本次版本的更新内容。"
 }
